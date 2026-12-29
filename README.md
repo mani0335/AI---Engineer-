@@ -7,6 +7,12 @@ A structure learning roadmap covering the fundamentals and important concepts of
 ### 1.Generative Ai Fundamentals
 - [] What is Generative Ai?
   - Generative AI is AI that creates new content, such as text, images, audio, video or code, by learning patterns from a very large amount of existing data.
+  -  Normal AI vs generative AI
+
+	Traditional AI	Generative AI
+Job	Predicts or classifies	Creates
+Example input	An email	"Write a leave email"
+Output	"Spam" or "not spam"	A new email
 - [] Generative AI vs Discriminative AI
 ### 2.Neural Networks & Architecture
 - [] Neural Networks
