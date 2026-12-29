@@ -15,7 +15,13 @@ A structure learning roadmap covering the fundamentals and important concepts of
 	| Job | Predicts or classifies | Creates new content |
 	| Example input | An email | "Write a leave email" |
 	| Output | "Spam" or "Not spam" | A new email |
-	
+
+	How it works (for text)
+
+	Data: it collects huge amounts of text.
+	Training: the model guesses the next piece of text, checks the real answer and adjusts its internal numbers (called 		parameters). This repeats billions of times.
+	Prompt: you give an instruction.
+	Generation: the text is split into small pieces called tokens. The model scores the possible next tokens, picks one, adds 	it and repeats.		
 - [] Generative AI vs Discriminative AI
 ### 2.Neural Networks & Architecture
 - [] Neural Networks
