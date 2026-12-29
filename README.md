@@ -8,7 +8,7 @@ A structure learning roadmap covering the fundamentals and important concepts of
 - [] What is Generative Ai?
   - Generative AI is AI that creates new content, such as text, images, audio, video or code, by learning patterns from a very large amount of existing data.
   
-## Normal AI vs Generative AI
+### Normal AI vs Generative AI
 
 | Category | Traditional AI | Generative AI |
 |---|---|---|
